@@ -60,17 +60,11 @@ Backend Engineer passionate about building **high-throughput microservices**, **
 - Built waitlist promotion engine handling 10 concurrent upgrades on registration cancellations.
 - Configured observability metrics via Prometheus & Grafana, achieving zero HTTP failures across load tests.
 
-### 🔷 HookPulse | *FastAPI, Python, PostgreSQL, Docker, Prometheus, Grafana*
-> High-throughput real-time webhook ingestion engine.
-- Delivered **1,734 webhook payloads at a 99.6% success rate** using async worker pools with exponential backoff retries.
-- Reduced P95 response latency from **2.19s to 1.04s** and boosted throughput to 2.16 RPS.
-- Optimized DB performance by **21.2%** with connection pooling and query refactoring.
-
 ---
 
 ## 💼 Work Experience
 
-### **Hardware Engineer Intern** — *autoAbode Electronics Consumer Pvt. Ltd.*
+### **Application Engineer** — *autoAbode Electronics Consumer Pvt. Ltd.*
 *(Mar 2026 – Jul 2026)*
 - Designed autonomous drones for obstacle detection and route planning in agriculture, surveillance, and rescue.
 - Configured flight controllers, GPS modules, and cameras for autonomous navigation and real-time communication.
@@ -81,5 +75,5 @@ Backend Engineer passionate about building **high-throughput microservices**, **
 ## 📫 Connect with Me
 - **Email:** sshrivastava.akshatt@gmail.com
 - **LinkedIn:** [Akshat Shrivastava](https://linkedin.com)
-- **LeetCode:** [LeetCode Knight Profile](https://leetcode.com)
+- **LeetCode:** [LeetCode Guardian Profile](https://leetcode.com/u/Shri_Akshat/)
 - **CodeChef:** 4-Star Coder (Global Rank #28)
