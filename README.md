@@ -46,12 +46,6 @@ Backend Engineer passionate about building **high-throughput microservices**, **
 
 ---
 
-<p align="center">
-  <img src="assets/featured-projects.svg" alt="Featured Projects & Load Test Benchmarks" width="100%" />
-</p>
-
----
-
 ## 📌 Featured Work
 
 ### 🔷 Event Flow | *Go, Gin, PostgreSQL, Redis, Docker, Azure, Prometheus, Grafana*
